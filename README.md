@@ -3,8 +3,6 @@ Cherenkov Astronomy Data School, Paris, 2026
 
 ![Banner_CADS2026](pics/Banner_V2.png)
 
-**Disclaimer** : still under construction!
-
 Locations:
 - all days except Wednesday : Observatoire de Paris, 77 Av. Denfert Rochereau, Paris
 - Wednesday : Salle CIAS, Observatoire de Meudon ([OpenStreeMap](https://www.openstreetmap.org/note/new?lat=48.805069&lon=2.230761#map=17/48.805092/2.231694&layers=N))
